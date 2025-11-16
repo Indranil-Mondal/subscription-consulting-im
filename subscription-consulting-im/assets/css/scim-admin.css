@@ -1,0 +1,138 @@
+/* Admin CSS for Subscription Consulting IM plugin */
+
+.scim-availability-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#scim-current-month {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.scim-calendar {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.scim-calendar th,
+.scim-calendar td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.scim-calendar th {
+    background-color: #f5f5f5;
+}
+
+.scim-calendar td {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.scim-calendar td:hover:not(.past) {
+    background-color: #f0f7ff;
+}
+
+.scim-calendar td.available {
+    background-color: #d4edda !important;
+    color: #155724;
+    font-weight: bold;
+}
+
+.scim-calendar td.past {
+    background-color: #f5f5f5;
+    color: #999;
+    cursor: not-allowed;
+}
+
+/* Form styling */
+.form-table th {
+    width: 200px;
+}
+
+/* Better buttons */
+.page-title-action, 
+.button-primary {
+    transition: all 0.2s ease;
+}
+
+.page-title-action:hover,
+.button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Availability Calendar Styles */
+#availability-calendar {
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.calendar-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#current-month-display {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+.calendar-table th {
+    background-color: #f1f1f1;
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.calendar-table td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    height: 40px;
+    width: 40px;
+    transition: background-color 0.2s;
+}
+
+.calendar-table td:hover:not(:empty) {
+    background-color: #f0f7ff;
+}
+
+.calendar-table td.available {
+    background-color: #dff0d8;
+    color: #3c763d;
+    font-weight: bold;
+}
+
+.calendar-table td.past {
+    background-color: #f5f5f5;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.calendar-table td.available.past {
+    background-color: #e8e8e8;
+    color: #777;
+}
+
+/* Form styling */
+.form-table th {
+    width: 200px;
+} 

@@ -1,0 +1,910 @@
+/* Subscription Consulting IM - Public Styles */
+
+/* Consultant Cards */
+.scim-consultants-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 20px;
+    margin-bottom: 30px;
+}
+
+.scim-consultant-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.scim-consultant-card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}
+
+.scim-consultant-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.scim-consultant-category {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.scim-consultant-bio {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Booking Modal */
+#scim-booking-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 9999;
+    overflow: auto;
+}
+
+.scim-modal-content {
+    position: relative;
+    background-color: #fff;
+    margin: 50px auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.scim-close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #999;
+    cursor: pointer;
+}
+
+.scim-close-modal:hover {
+    color: #333;
+}
+
+#scim-booking-form {
+    margin-top: 20px;
+}
+
+.scim-form-group {
+    margin-bottom: 20px;
+}
+
+.scim-form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.scim-form-group select,
+.scim-form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#scim-booking-submit {
+    background-color: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#scim-booking-submit:hover {
+    background-color: #005a87;
+}
+
+/* Messages */
+#scim-booking-message {
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    display: none;
+}
+
+#scim-booking-message.error {
+    background-color: #ffeaea;
+    color: #c00;
+    border: 1px solid #ffb9b9;
+}
+
+#scim-booking-message.success {
+    background-color: #eaffea;
+    color: #0a0;
+    border: 1px solid #b9ffb9;
+}
+
+/* Button Styles */
+.scim-book-consultation-btn {
+    display: inline-block;
+    background-color: #0073aa;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.scim-book-consultation-btn:hover {
+    background-color: #005a87;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* User Dashboard */
+.scim-consultation-days {
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid #0073aa;
+}
+
+.scim-upcoming-bookings {
+    margin-top: 30px;
+}
+
+.scim-booking-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+.scim-booking-date {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.scim-booking-consultant {
+    color: #666;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .scim-consultants-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .scim-modal-content {
+        width: 95%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+}
+
+/* Consultant Detail Page */
+.scim-consultant-detail-page {
+    /* Add specific styling for the detail page container if needed */
+}
+
+.scim-consultant-header {
+    background-size: cover;
+    background-position: center;
+    padding: 4em 2em;
+    position: relative;
+    color: #fff;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 2em;
+}
+
+.scim-header-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2em;
+    border-radius: 8px;
+    display: inline-block;
+    max-width: 90%;
+}
+
+.scim-profile-picture {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    margin-bottom: 1em;
+    object-fit: cover;
+}
+
+.scim-consultant-name {
+    font-size: 2.5em;
+    margin: 0.2em 0;
+    color: #fff;
+}
+
+.scim-consultant-category {
+    font-size: 1.2em;
+    font-style: italic;
+    color: #eee;
+}
+
+.scim-consultant-content-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1em;
+}
+
+.scim-consultant-main-content {
+    flex: 2;
+    min-width: 300px;
+}
+
+.scim-consultant-sidebar {
+    flex: 1;
+    min-width: 250px;
+}
+
+.scim-section {
+    margin-bottom: 2em;
+    background-color: #fff;
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.scim-section h2 {
+    margin-top: 0;
+    margin-bottom: 1em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5em;
+    font-size: 1.5em;
+}
+
+.scim-sidebar-widget {
+    margin-bottom: 1.5em;
+    background-color: #f8f9fa;
+    padding: 1.5em;
+    border-radius: 8px;
+}
+
+.scim-sidebar-widget h3 {
+    margin-top: 0;
+    margin-bottom: 0.8em;
+    font-size: 1.2em;
+}
+
+.scim-sidebar-widget ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.scim-sidebar-widget li {
+    margin-bottom: 0.5em;
+}
+
+.scim-sidebar-widget li a {
+    text-decoration: none;
+    color: #0073aa;
+}
+
+.scim-sidebar-widget li a:hover {
+    text-decoration: underline;
+}
+
+.scim-sidebar-widget .dashicons {
+    margin-right: 0.5em;
+    vertical-align: middle;
+}
+
+/* Detail Page Calendar */
+#scim-detail-calendar {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 4px;
+    background: #fff;
+}
+
+#scim-detail-calendar .calendar-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#scim-detail-calendar #current-month-display {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#calendar-grid table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+#calendar-grid th, 
+#calendar-grid td {
+    text-align: center;
+    padding: 10px 5px;
+    border: 1px solid #eee;
+    height: 50px; /* Ensure consistent cell height */
+    vertical-align: middle;
+}
+
+#calendar-grid th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+}
+
+#calendar-grid td.empty {
+    background-color: #fafafa;
+}
+
+#calendar-grid td.past,
+#calendar-grid td.unavailable {
+    background-color: #f1f1f1;
+    color: #aaa;
+    cursor: default;
+}
+
+#calendar-grid td.available {
+    background-color: #e7f7e7;
+    color: #3c763d;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#calendar-grid td.available:hover {
+    background-color: #d4edda;
+}
+
+#calendar-grid td.booked {
+    background-color: #fdecec;
+    color: #a94442;
+    text-decoration: line-through;
+    cursor: default;
+}
+
+#calendar-grid td.selected {
+    background-color: #a7d7f9 !important; /* High priority */
+    color: #fff !important;
+    border: 2px solid #0073aa;
+    font-weight: bold;
+}
+
+.calendar-legend {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.calendar-legend .legend-item {
+    display: inline-block;
+    margin: 0 10px;
+    padding-left: 20px;
+    position: relative;
+    font-size: 0.9em;
+}
+
+.calendar-legend .legend-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    border: 1px solid #ccc;
+}
+
+.calendar-legend .legend-item.available::before {
+    background-color: #e7f7e7;
+}
+
+.calendar-legend .legend-item.booked::before {
+    background-color: #fdecec;
+}
+
+.calendar-legend .legend-item.past::before {
+    background-color: #f1f1f1;
+}
+
+#scim-booking-area {
+    margin-top: 20px;
+}
+
+#scim-detail-booking-form {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+#scim-booking-confirmation-message {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#scim-booking-response .error {
+    color: red;
+    font-weight: bold;
+}
+
+#scim-booking-response .success {
+    color: green;
+    font-weight: bold;
+}
+
+/* Similar Consultants */
+.scim-similar-consultants {
+    margin-top: 3em;
+    padding-top: 2em;
+    border-top: 2px solid #eee;
+}
+
+.scim-similar-consultants h2 {
+    text-align: center;
+    margin-bottom: 1.5em;
+}
+
+.scim-consultants-grid .scim-consultant-card {
+    /* Use styles from the main consultant list */
+}
+
+.scim-card-link-wrap {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.scim-card-profile-pic {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 1em;
+}
+
+.scim-card-content {
+    padding: 0 1em 1em;
+    flex-grow: 1;
+}
+
+.scim-card-content h3 {
+    font-size: 1.1em;
+    margin: 0 0 0.5em;
+}
+
+.scim-card-content p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Improved Consultant List Page */
+.scim-consultants-page {
+    max-width: 1200px;
+    margin: 2em auto;
+    padding: 0 15px;
+}
+
+.scim-page-header {
+    margin-bottom: 2em;
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid #eee;
+}
+
+.scim-page-header h2 {
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 1em;
+    color: #333;
+}
+
+.scim-user-info-filter-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start; /* Align items to top */
+    gap: 2em;
+    background-color: #f8f9fa;
+    padding: 1.5em;
+    border-radius: 8px;
+}
+
+.scim-user-subscription-info {
+    flex: 1;
+    min-width: 280px;
+    background-color: #fff;
+    padding: 1em 1.5em;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.scim-user-subscription-info.no-subscription {
+    text-align: center;
+}
+
+.scim-user-subscription-info h3 {
+    margin-top: 0;
+    margin-bottom: 0.8em;
+    font-size: 1.2em;
+    color: #444;
+}
+
+.scim-user-subscription-info table {
+    width: 100%;
+    margin-bottom: 1em;
+    border-collapse: collapse;
+}
+
+.scim-user-subscription-info th,
+.scim-user-subscription-info td {
+    text-align: left;
+    padding: 0.5em 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95em;
+}
+
+.scim-user-subscription-info th {
+    width: 40%;
+    color: #666;
+}
+
+.scim-user-subscription-info td .scim-status {
+     display: inline-block;
+     padding: 3px 8px;
+     border-radius: 3px;
+     font-size: 0.9em;
+     font-weight: bold;
+     text-transform: capitalize;
+}
+.scim-user-subscription-info td .scim-status-active { background-color: #dff0d8; color: #3c763d; }
+.scim-user-subscription-info td .scim-status-expired, 
+.scim-user-subscription-info td .scim-status-cancelled,
+.scim-user-subscription-info td .scim-status-pending,
+.scim-user-subscription-info td .scim-status-on-hold {
+     background-color: #f2dede; color: #a94442; 
+}
+
+.scim-user-subscription-info .scim-manage-link {
+    font-size: 0.9em;
+    text-decoration: none;
+}
+
+.scim-category-filter {
+    flex: 1;
+    min-width: 250px;
+    text-align: right;
+}
+
+.scim-category-filter label {
+    margin-right: 0.5em;
+    font-weight: bold;
+    color: #555;
+}
+
+.scim-category-filter select {
+    padding: 0.5em;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    min-width: 150px;
+}
+
+/* Consultant Card Redesign */
+.scim-consultants-grid .scim-consultant-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    height: 100%; /* Ensure cards in a row have same height */
+    border: 1px solid #e0e0e0;
+}
+
+.scim-consultants-grid .scim-consultant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.scim-card-content {
+    padding: 1.5em;
+    flex-grow: 1; /* Allow content to grow */
+    display: flex;
+    flex-direction: column;
+}
+
+.scim-card-header-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1em;
+    gap: 15px;
+}
+
+.scim-card-profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.scim-card-profile-pic-placeholder {
+    width: 60px; /* Match size */
+    height: 60px;
+    flex-shrink: 0;
+    /* Optional: add a background or icon */
+    background-color: #eee;
+    border-radius: 50%;
+}
+
+.scim-card-name-cat {
+    flex-grow: 1;
+}
+
+.scim-card-title-link {
+    text-decoration: none;
+    color: #333;
+}
+.scim-card-title-link:hover h3 {
+    color: #0073aa;
+}
+
+.scim-card-content h3 {
+    margin: 0 0 0.2em;
+    font-size: 1.3em;
+    line-height: 1.3;
+    color: #333;
+    transition: color 0.2s;
+}
+
+.scim-category-tag {
+    display: inline-block;
+    background-color: #eee;
+    color: #555;
+    padding: 0.2em 0.6em;
+    border-radius: 15px;
+    font-size: 0.8em;
+    margin-bottom: 0.8em;
+}
+
+.scim-consultant-experience {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 0.8em;
+    border-top: 1px dashed #eee;
+    padding-top: 0.8em;
+}
+.scim-consultant-experience strong {
+    color: #333;
+}
+
+.scim-card-content .scim-consultant-description {
+    font-size: 0.95em;
+    color: #666;
+    line-height: 1.5;
+    flex-grow: 1; /* Allow description to take available space */
+    margin-bottom: 1em;
+}
+
+.scim-card-footer {
+    padding: 0 1.5em 1.5em;
+    /* display: flex; */ /* No longer needed if only one button */
+    /* justify-content: space-between; */
+    gap: 10px;
+    margin-top: auto; /* Push footer to bottom */
+    text-align: center; /* Center the single button */
+}
+
+.scim-card-footer .scim-view-details-btn {
+     width: 100%; /* Make button full width */
+}
+
+.scim-button-primary,
+.scim-button-secondary {
+    flex: 1;
+    text-align: center;
+    padding: 0.6em 1em !important;
+    font-size: 0.9em !important;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.scim-button-primary {
+    background-color: #0073aa !important;
+    border-color: #0073aa !important;
+    color: #fff !important;
+}
+.scim-button-primary:hover {
+    background-color: #005a87 !important;
+    border-color: #005a87 !important;
+    color: #fff !important;
+}
+
+.scim-button-secondary {
+    background-color: #f0f0f0 !important;
+    border-color: #ccc !important;
+    color: #333 !important;
+}
+.scim-button-secondary:hover {
+    background-color: #e0e0e0 !important;
+    border-color: #bbb !important;
+    color: #000 !important;
+}
+
+.scim-no-consultants-found {
+    text-align: center;
+    padding: 3em;
+    font-size: 1.1em;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .scim-user-info-filter-wrap {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .scim-category-filter {
+        text-align: left;
+        margin-top: 1em;
+    }
+    .scim-category-filter select {
+        width: 100%;
+    }
+}
+
+/*--------------------------------------------------------------
+### 1.3 Consultants Page Header & Filters
+--------------------------------------------------------------*/
+.scim-consultants-header {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.scim-consultants-header h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #333;
+}
+
+.scim-subscription-info {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.scim-subscription-info h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    color: #555;
+}
+
+/* Style the subscription info table */
+.scim-subscription-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 15px; /* Added bottom margin */
+}
+
+.scim-subscription-info-table td {
+    padding: 8px 12px;
+    border: 1px solid #eee;
+    font-size: 0.95em;
+}
+
+.scim-subscription-info-table td:first-child {
+    font-weight: bold;
+    background-color: #f8f8f8;
+    width: 120px; /* Adjust as needed */
+}
+
+.scim-subscription-info-table .scim-status {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+/* --- Filter Styles --- */
+.scim-filters-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 30px; /* Increased horizontal gap */
+    align-items: flex-end; /* Align items to the bottom */
+    margin-top: 20px;
+    padding-top: 20px; /* Increased padding */
+    border-top: 1px dashed #ccc;
+}
+
+.scim-filter-group {
+    margin-bottom: 0; /* Removed bottom margin, rely on flex gap */
+    flex-grow: 1; /* Allow groups to grow */
+}
+
+.scim-filter-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444;
+    background-color: #fff;
+}
+
+/* Styles for checkbox groups */
+.scim-checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* Spacing between checkboxes */
+    max-height: 100px; /* Limit height */
+    overflow-y: auto; /* Add scroll if needed */
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.scim-checkbox-group label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: normal; /* Reset font weight for checkbox labels */
+    margin-bottom: 0; /* Override group label margin */
+    padding: 2px 0; /* Added small padding */
+}
+
+.scim-checkbox-group input[type="checkbox"] {
+    margin-right: 5px;
+    cursor: pointer;
+    padding: 8px 15px;
+}
+
+/* Filter Buttons */
+.scim-filters-container .button {
+    padding: 8px 15px;
+}
+
+.scim-filters-container .scim-button-link {
+    margin-left: 5px;
+    text-decoration: none;
+    color: #777;
+    line-height: normal; /* Ensure consistent alignment */
+    align-self: center; /* Center vertically with button */
+}
+.scim-filters-container .scim-button-link:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+/*--------------------------------------------------------------
+### 1.6 General Styles & Utilities
+--------------------------------------------------------------*/ 
